@@ -8,5 +8,5 @@ description: Turn a family tree or genealogy research (a GEDCOM file, notes, a d
 Follow [AGENTS.md](../../AGENTS.md) at the root of this repository or plugin, from "Rules that matter more than a full deck" to "Hand it over".
 The file format is in [docs/family-file.md](../../docs/family-file.md). There are no commands to run.
 
-Work in the person's folder, never inside the plugin's folder. In short: find what exists → ask who the game is for → write `family.json` → write 15 to 40 facts with
+Work in the person's folder, never inside the plugin's folder. In short: find what exists → ask who the game is for → write `family.json` → write the fact questions with
 sources → design the emblem → check the file → the person drops it on https://bindermeir.github.io/dynasty-family/#make → say what is weak and who is still missing.

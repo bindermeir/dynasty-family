@@ -288,7 +288,7 @@
   "make.ai.d": "Works in Claude, ChatGPT, Claude Code, Codex and others. If your research is in a folder, open that folder there first. Your AI writes a family file, family.json. Bring it back to this page.",
   "make.ai.copy": "Copy",
   "make.file": "Bring a family tree file",
-  "make.file.d": "The family.json your AI wrote, together with its pictures. Or a GEDCOM file (.ged) from Ancestry, MyHeritage, FamilySearch, Geni, Gramps and others.",
+  "make.file.d": "The family.json your AI wrote, together with its pictures. Or a GEDCOM file (.ged) from Ancestry, MyHeritage, Geni, Gramps and others.",
   "make.file.pick": "Choose a file",
   "make.file.drop": "or drop it anywhere on this page",
   "make.type": "Start with names",

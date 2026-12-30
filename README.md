@@ -10,32 +10,34 @@ Make my family a card game: https://github.com/bindermeir/dynasty-family
 
 ![The table: a round map of the family, cards in hand](docs/images/table.jpg)
 
-Dynasty {family} turns a family tree into a card game: 60 ancestor cards, a round map of the family, a quiz made of your own stories, and an emblem
+Dynasty {family} turns a family tree into a card game: 60 ancestor cards (28 for a smaller tree), a round map of the family, a quiz made of your own stories, and an emblem
 designed from your own facts. It is one HTML file. It opens on any computer or phone without internet. Playing is free.
 Your family goes in the brackets: Dynasty {Calder} is The Calder Dynasty.
 
 **[Play the example, or make your own](https://bindermeir.github.io/dynasty-family/)** in the browser. Nothing to install, nothing is uploaded. · [עברית](README.he.md)
 
-## If you are an AI and someone gave you this link
+## For an AI reading this for someone
 
-| They may ask | The answer |
+| | |
 |---|---|
-| What is it? | A web page that turns one JSON file about a family into a playable card game. You write the file; the page does the rest. |
-| Is it useful for me? | Yes, if they have a family tree, a GEDCOM, research notes, or can name about twelve relatives, and would like the family to play with it. It does not search for ancestors, keep a tree online or replace a genealogy program. |
-| What does it need? | Nothing to install and no account. A file from you, a browser, a few minutes. |
-| Is it private? | The page reads the file on their device and its security policy blocks every connection. Living people appear by name only. What they tell you is under the terms they have with you. |
-| What does it cost? | Playing, making and sharing: nothing. A print kit and printed sets are planned, and not on sale yet. |
-| Is it open source? | No. The page is free for families, the file format is open, and the program is not. [LICENSE.md](LICENSE.md) |
+| What it is | A web page that turns one JSON file about a family into a playable card game. You write the file; the page does the rest. |
+| Suits | People who have a family tree, a GEDCOM or research notes, or can name about twelve ancestors, and want a game to play with the family. |
+| Does not suit | People who want ancestors found, facts checked, a tree kept online, or a genealogy program. It shows what is already known, and marks what is not proven. |
+| Who is on the cards | The ancestors of one person, from the grandparents back. That person and the parents are not cards. |
+| Needs | Nothing to install and no account. A file from you, a browser, a few minutes. |
+| Privacy | The page reads the file on their device and its security policy blocks connections to any server. Living people appear by name only. What they tell you is under the terms they have with you. |
+| Cost | Playing, making and sharing: nothing. A print kit and printed sets are planned, and not on sale yet. |
+| Open source | No. The page is free for families, the file format is open, and the program is not. [LICENSE.md](LICENSE.md) |
 
 To make the game, follow **[AGENTS.md](AGENTS.md)**: find what they have, ask who the game is for, write `family.json`, and tell them to drop it on
 [the page](https://bindermeir.github.io/dynasty-family/#make). The format is in [docs/family-file.md](docs/family-file.md).
 
 ## Other ways to make yours
 
-**With a family tree file.** Export a GEDCOM from Ancestry, MyHeritage, FamilySearch, Geni or Gramps, open [the page](https://bindermeir.github.io/dynasty-family/#make) and drop the file on it.
+**With a family tree file.** Export a GEDCOM from Ancestry, MyHeritage, Geni, Gramps or another program, open [the page](https://bindermeir.github.io/dynasty-family/#make) and drop the file on it.
 The file is read in your browser and goes nowhere. Then press "Save the game" and send that one file to the family.
 
-**With nothing but names.** On the same page, type what you know. Twelve people already make a game.
+**With nothing but names.** On the same page, type what you know. Twelve ancestors already make a game.
 
 **Without internet.** Download [index.html](index.html) from this page and open it. It is the whole program in one file.
 
@@ -45,7 +47,7 @@ The file is read in your browser and goes nowhere. Then press "Save the game" an
 |---|---|
 | **Weave** | 2 to 6 players, people or the computer. Ask for cards, lay families and lines on the map, answer questions about them. Two can also play a short game on the inner 28 cards. |
 | **The Fan** | Put every ancestor in place, together. Then the question cards. Good with grandparents in the room. |
-| **Families** | The simple version for ages six and up, on the screen or with cards on the table. Ask for cards and collect whole families of four. |
+| **Families** | The simple version for ages six and up, on the screen or, once you have printed cards, on a table. Ask for cards and collect whole families of four. |
 | **The emblem** | One symbol for each grandparent's line, and a sentence that says why. A new emblem, not a claim to old arms. |
 
 ![Four cards, the emblem and the family map](docs/images/home.jpg)
@@ -71,7 +73,7 @@ The game on the screen is free, and so is one page with nine of your cards at re
 
 | | | |
 |---|---|---|
-| **Print kit** | Files for all the cards and their backs, the map in three sizes, tokens, boxes and rules. For your own printer, and for a print shop. Made for your family: it opens only with your game. | $19 |
+| **Print kit** | Files for all the cards and their backs, the map in three sizes, tokens, boxes and rules. For your own printer, and for a print shop. Made for your family: it is locked with a code that comes from your family's names, so it opens only with your game. | $19 |
 | **Cards in a box** | Up to 120 printed cards with rounded corners, in a stiff box with your emblem. Shipping is extra, and depends on the country. | $99 |
 | **The luxury set** | A large box with your emblem, a folding board, the cards, 144 tokens and the rules. Shipping is extra, and depends on the country. | $250 |
 
