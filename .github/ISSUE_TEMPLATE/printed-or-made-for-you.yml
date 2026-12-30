@@ -1,0 +1,26 @@
+name: On paper, or made for me
+description: Tell me which of these you would want. Nothing is for sale yet.
+title: "I would like: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nothing is for sale yet, and this is not an order. **This page is public: please leave out names and details of your family.**
+  - type: checkboxes
+    id: what
+    attributes:
+      label: What would you like?
+      options:
+        - label: Print kit, $19 - files of my own game, for my printer or a print shop
+        - label: Cards in a box, $99 plus shipping
+        - label: The luxury set, $250 plus shipping - large box, folding board, cards, tokens, rules
+        - label: Someone to make the game for me from my tree, documents and stories
+        - label: A licence to use this in my own product or service
+  - type: input
+    id: where
+    attributes:
+      label: Which country would it go to?
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else, such as a date it is needed for, or a price that would suit you better

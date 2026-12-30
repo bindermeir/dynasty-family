@@ -1,0 +1,86 @@
+{
+  "format": "dynasty/1",
+  "game": {
+    "title": "",
+    "family": "שקדי",
+    "language": "he",
+    "root": "p1",
+    "depth": 4,
+    "motto": "כולם סביב השולחן",
+    "example": true
+  },
+  "privacy": {
+    "living": "name"
+  },
+  "crest": {
+    "division": "quarterly",
+    "quarters": [
+      {
+        "charge": "spool",
+        "field": "blue",
+        "metal": "gold",
+        "text": "יעקב שקדי היה אורג בלודז׳ (מס׳ 8)."
+      },
+      {
+        "charge": "tree",
+        "field": "green",
+        "metal": "gold",
+        "text": "אליהו מנדלסון נטע פרדס ברחובות (מס׳ 10)."
+      },
+      {
+        "charge": "anvil",
+        "field": "green",
+        "metal": "gold",
+        "text": "בענף אזולאי היו צורפים, אב ובן (מס׳ 24 ו-12)."
+      },
+      {
+        "charge": "violin",
+        "field": "blue",
+        "metal": "gold",
+        "text": "סאלח כדורי הביא איתו כינור מבגדאד (מס׳ 14)."
+      }
+    ],
+    "garland": "laurel",
+    "top": "sun",
+    "motto": "כולם סביב השולחן",
+    "name": "שקדי"
+  },
+  "people": [
+    {"id":"p1","name":"יעל שקדי","sex":"f","father":"p2","mother":"p3","born":{"date":"2012","place":"חיפה"},"living":true},
+    {"id":"p2","name":"אורי שקדי","sex":"m","father":"p4","mother":"p5","born":{"date":"1979","place":"חיפה"},"living":true},
+    {"id":"p3","name":"מיכל אזולאי","sex":"f","birthSurname":"אזולאי","father":"p6","mother":"p7","born":{"date":"1981","place":"באר שבע"},"living":true},
+    {"id":"p4","name":"משה שקדי","sex":"m","father":"p8","mother":"p9","born":{"date":"1947","place":"חיפה"},"died":{"date":"2016","place":"חיפה"},"occupation":"ימאי","proof":"documented","sources":["תעודת לידה, חיפה (דוגמה)"],"story":"הביא מכל נמל כפית אחת."},
+    {"id":"p5","name":"שרה מנדלסון","sex":"f","birthSurname":"מנדלסון","father":"p10","mother":"p11","born":{"date":"1951","place":"רחובות"},"living":true},
+    {"id":"p6","name":"דוד אזולאי","sex":"m","father":"p12","mother":"p13","born":{"date":"1949","place":"מרקש, מרוקו"},"died":{"date":"2019","place":"באר שבע"},"occupation":"נגר","proof":"documented","sources":["תעודת עולה, 1956 (דוגמה)"],"story":"בנה לכל נכד כיסא בגובה הנכון."},
+    {"id":"p7","name":"רות כדורי","sex":"f","birthSurname":"כדורי","father":"p14","mother":"p15","born":{"date":"1954","place":"באר שבע"},"living":true},
+    {"id":"p8","name":"יעקב שקדי","sex":"m","father":"p16","mother":"p17","born":{"date":"1915","place":"לודז׳, פולין"},"died":{"date":"1990","place":"חיפה"},"occupation":"אורג","proof":"documented","sources":["תיק סרטיפיקט, 1935 (דוגמה)"],"story":"לפני העלייה נקרא מנדלבוים."},
+    {"id":"p9","name":"חיה גרינשטיין","sex":"f","birthSurname":"גרינשטיין","father":"p18","born":{"date":"1919","place":"לודז׳, פולין"},"died":{"date":"2003","place":"חיפה"},"occupation":"גננת","proof":"documented","sources":["רישום נישואין, חיפה, 1941 (דוגמה)"]},
+    {"id":"p10","name":"אליהו מנדלסון","sex":"m","father":"p20","mother":"p21","born":{"date":"1912","place":"ברלין, גרמניה"},"died":{"date":"1984","place":"רחובות"},"occupation":"פרדסן","proof":"documented","sources":["תיק הגירה, 1933 (דוגמה)"],"story":"למד ספרות עתיקה ונטע תפוזים."},
+    {"id":"p11","name":"לאה הירש","sex":"f","birthSurname":"הירש","father":"p22","born":{"date":"1920","place":"המבורג, גרמניה"},"died":{"date":"2010","place":"רחובות"},"occupation":"אחות","proof":"documented","sources":["תעודת הסמכה, 1942 (דוגמה)"]},
+    {"id":"p12","name":"מסעוד אזולאי","sex":"m","father":"p24","mother":"p25","born":{"date":"1920","place":"מרקש, מרוקו"},"died":{"date":"1998","place":"באר שבע"},"occupation":"צורף","proof":"documented","sources":["תעודת עולה, 1956 (דוגמה)"]},
+    {"id":"p13","name":"עישה בן חמו","sex":"f","birthSurname":"בן חמו","father":"p26","born":{"date":"1927","place":"אסווירה, מרוקו"},"died":{"date":"2012","place":"באר שבע"},"occupation":"תופרת","proof":"documented","sources":["תעודת עולה, 1956 (דוגמה)"],"story":"זכרה בעל פה את כל שירי החתונה של אסווירה."},
+    {"id":"p14","name":"סאלח כדורי","sex":"m","father":"p28","mother":"p29","born":{"date":"1922","place":"בגדאד, עיראק"},"died":{"date":"1995","place":"באר שבע"},"occupation":"כנר","proof":"documented","sources":["תעודת עולה, 1951 (דוגמה)"],"story":"הכינור הגיע איתו במטוס, המזוודה לא."},
+    {"id":"p15","name":"נעימה ששון","sex":"f","birthSurname":"ששון","father":"p30","born":{"date":"1930","place":"בצרה, עיראק"},"died":{"date":"2017","place":"באר שבע"},"occupation":"מורה","proof":"documented","sources":["תעודת הוראה (דוגמה)"]},
+    {"id":"p16","name":"מאיר לייב מנדלבוים","sex":"m","born":{"date":"1888","place":"לודז׳, פולין"},"occupation":"סוחר אריגים","proof":"likely","sources":["מדריך מסחרי, לודז׳ (דוגמה)"]},
+    {"id":"p17","name":"פייגא","sex":"f","proof":"tradition","sources":["סיפור משפחתי (דוגמה)"],"story":"זוכרים רק את השם הפרטי."},
+    {"id":"p18","name":"אברהם גרינשטיין","sex":"m","born":{"date":"1885","place":"פיוטרקוב, פולין"},"died":{"date":"1938","place":"לודז׳, פולין"},"occupation":"מלמד","proof":"documented","sources":["מצבה, לודז׳ (דוגמה)"]},
+    {"id":"p20","name":"יוליוס מנדלסון","sex":"m","born":{"date":"1878","place":"ברלין, גרמניה"},"died":{"date":"1951","place":"רחובות"},"occupation":"רוקח","proof":"documented","sources":["רישום לידה, ברלין (דוגמה)"]},
+    {"id":"p21","name":"אלזה רוזנטל","sex":"f","birthSurname":"רוזנטל","born":{"date":"1886","place":"דרזדן, גרמניה"},"died":{"date":"1969","place":"רחובות"},"proof":"documented","sources":["רישום נישואין, ברלין, 1909 (דוגמה)"]},
+    {"id":"p22","name":"מקס הירש","sex":"m","born":{"date":"1884","place":"המבורג, גרמניה"},"died":{"date":"1947","place":"חיפה"},"occupation":"קצין אונייה","proof":"likely","sources":["מכתבי משפחה (דוגמה)"]},
+    {"id":"p24","name":"יצחק אזולאי","sex":"m","born":{"date":"בערך 1890","place":"מרקש, מרוקו"},"died":{"date":"1954","place":"מרקש, מרוקו"},"occupation":"צורף","proof":"likely","sources":["כתובה, 1912 (דוגמה)"]},
+    {"id":"p25","name":"רחל אוחיון","sex":"f","birthSurname":"אוחיון","born":{"date":"1895","place":"מרקש, מרוקו"},"died":{"date":"1960","place":"באר שבע"},"proof":"documented","sources":["כתובה, 1912 (דוגמה)"]},
+    {"id":"p26","name":"שלמה בן חמו","sex":"m","surname":"בן חמו","born":{"date":"1893","place":"אסווירה, מרוקו"},"died":{"date":"1950","place":"אסווירה, מרוקו"},"occupation":"סוחר תה","proof":"documented","sources":["רישום קהילה, אסווירה (דוגמה)"]},
+    {"id":"p28","name":"עזרא כדורי","sex":"m","born":{"date":"1890","place":"בגדאד, עיראק"},"died":{"date":"1963","place":"רמת גן"},"occupation":"סוחר תבואה","proof":"documented","sources":["תעודת עולה, 1951 (דוגמה)"]},
+    {"id":"p29","name":"חביבה מנשה","sex":"f","birthSurname":"מנשה","born":{"date":"1899","place":"בגדאד, עיראק"},"died":{"date":"1979","place":"רמת גן"},"proof":"documented","sources":["תעודת עולה, 1951 (דוגמה)"]},
+    {"id":"p30","name":"ששון בן אפרים","sex":"m","surname":"ששון","born":{"date":"בערך 1895","place":"בצרה, עיראק"},"occupation":"דייג","proof":"tradition","sources":["סיפור משפחתי (דוגמה)"]}
+  ],
+  "facts": [
+    {"person":"p4","question":"מי הביא מכל נמל כפית אחת?","story":"יש במגירה שלושים ושמונה כפיות, אף אחת לא דומה לאחרת.","source":"סיפור משפחתי (דוגמה)"},
+    {"person":"p14","question":"הכינור של מי הגיע במטוס, והמזוודה לא?","story":"בשבוע הראשון הוא ניגן בחתונה בחליפה שאולה.","source":"סיפור של רות (דוגמה)"},
+    {"person":"p10","question":"מי למד ספרות עתיקה ונטע תפוזים?","story":"לעצים בשורה הראשונה הוא קרא בשמות של משוררים.","source":"מכתבים (דוגמה)"},
+    {"person":"p6","question":"מי בנה לכל נכד כיסא בגובה הנכון?","story":"מתחת לכל כיסא רשום תאריך.","source":"סיפור של מיכל (דוגמה)"},
+    {"person":"p13","question":"מי זכרה בעל פה את כל שירי החתונה של אסווירה?","story":"היא שרה אותם גם במטבח, בלי קשר לחתונות.","source":"הקלטה משפחתית (דוגמה)"},
+    {"person":"p8","question":"מי החליף את שם המשפחה ממנדלבוים לשקדי?","story":"מנדלבוים ביידיש הוא עץ שקד.","source":"רישום שינוי שם (דוגמה)"},
+    {"person":"p17","question":"של מי זוכרים רק את השם הפרטי?","story":"שם המשפחה שלה הוא אחת השאלות הפתוחות.","source":"סיפור משפחתי (דוגמה)"}
+  ]
+}

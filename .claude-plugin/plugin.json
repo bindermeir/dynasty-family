@@ -1,0 +1,9 @@
+{
+  "name": "dynasty-family",
+  "version": "0.1.0",
+  "description": "Turn a family tree into a card game the whole family can play.",
+  "author": { "name": "Meir Binder" },
+  "homepage": "https://github.com/bindermeir/dynasty-family",
+  "repository": "https://github.com/bindermeir/dynasty-family",
+  "keywords": ["genealogy", "family-tree", "gedcom", "card-game"]
+}

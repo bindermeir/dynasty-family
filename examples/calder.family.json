@@ -1,0 +1,114 @@
+{
+  "format": "dynasty/1",
+  "game": {
+    "title": "",
+    "family": "Calder",
+    "language": "en",
+    "root": "p1",
+    "motto": "Still at the table",
+    "example": true
+  },
+  "privacy": {
+    "living": "name"
+  },
+  "crest": {
+    "division": "quarterly",
+    "quarters": [
+      {
+        "charge": "tower",
+        "field": "blue",
+        "metal": "gold",
+        "text": "A lighthouse tower: Thomas Calder kept the light (no. 16)."
+      },
+      {
+        "charge": "axe",
+        "field": "red",
+        "metal": "gold",
+        "text": "Erik Lindqvist felled timber, and his son Nils built houses from it (nos. 20 and 10)."
+      },
+      {
+        "charge": "wheat",
+        "field": "red",
+        "metal": "gold",
+        "text": "Four generations of millers and bakers in the Marchetti line (nos. 48, 24, 12 and 6)."
+      },
+      {
+        "charge": "violin",
+        "field": "blue",
+        "metal": "gold",
+        "text": "Hannah Gold taught the violin (no. 15)."
+      }
+    ],
+    "garland": "laurel",
+    "top": "star",
+    "motto": "Still at the table",
+    "name": "Calder"
+  },
+  "people": [
+    {"id":"p1","name":"Nora Calder","sex":"f","father":"p2","mother":"p3","born":{"date":"2014","place":"Portland, Maine"},"living":true},
+    {"id":"p2","name":"Daniel Calder","sex":"m","father":"p4","mother":"p5","born":{"date":"1981","place":"Portland, Maine"},"living":true},
+    {"id":"p3","name":"Sofia Marchetti","sex":"f","birthSurname":"Marchetti","father":"p6","mother":"p7","born":{"date":"1983","place":"New York"},"living":true},
+    {"id":"p4","name":"Frank Calder","sex":"m","father":"p8","mother":"p9","born":{"date":"14 May 1950","place":"Portland, Maine"},"died":{"date":"2 Nov 2018","place":"Portland, Maine"},"occupation":"boatbuilder","proof":"documented","sources":["Death certificate, Portland (example)"],"story":"Built eleven boats and could not swim."},
+    {"id":"p5","name":"Ruth Calder","sex":"f","birthSurname":"Lindqvist","father":"p10","mother":"p11","born":{"date":"1953","place":"Duluth, Minnesota"},"living":true},
+    {"id":"p6","name":"Paolo Marchetti","sex":"m","father":"p12","mother":"p13","born":{"date":"9 Jan 1949","place":"New York"},"died":{"date":"17 Mar 2021","place":"New York"},"occupation":"baker","proof":"documented","sources":["Birth certificate, New York (example)"],"story":"Opened the shop at four every morning for forty-one years."},
+    {"id":"p7","name":"Anna Marchetti","sex":"f","birthSurname":"Weiss","father":"p14","mother":"p15","born":{"date":"1955","place":"New York"},"living":true},
+    {"id":"p8","name":"William Calder","sex":"m","father":"p16","mother":"p17","born":{"date":"3 Feb 1920","place":"Portland, Maine"},"died":{"date":"30 Aug 1994","place":"Portland, Maine"},"occupation":"harbor pilot","proof":"documented","sources":["Pilot licence, 1947 (example)"]},
+    {"id":"p9","name":"Margaret Calder","sex":"f","birthSurname":"Doyle","father":"p18","mother":"p19","born":{"date":"21 Oct 1923","place":"Boston, Massachusetts"},"died":{"date":"5 Jun 2009","place":"Portland, Maine"},"occupation":"schoolteacher","proof":"documented","sources":["Marriage register, Boston, 1946 (example)"],"story":"Taught three generations of one street to read."},
+    {"id":"p10","name":"Nils Lindqvist","sex":"m","father":"p20","mother":"p21","born":{"date":"12 Dec 1918","place":"Duluth, Minnesota"},"died":{"date":"1987","place":"Duluth, Minnesota"},"occupation":"carpenter","proof":"documented","sources":["Census, 1930 (example)"]},
+    {"id":"p11","name":"Ingrid Lindqvist","sex":"f","birthSurname":"Dahl","father":"p22","born":{"date":"7 Jul 1924","place":"Ålesund, Norway"},"died":{"date":"2015","place":"Duluth, Minnesota"},"occupation":"seamstress","proof":"documented","sources":["Passenger list, Bergen to New York, 1929 (example)"],"story":"Crossed the ocean at five with a doll and a jar of cloudberries."},
+    {"id":"p12","name":"Giuseppe Marchetti","sex":"m","father":"p24","mother":"p25","born":{"date":"19 Mar 1916","place":"Lucca, Italy"},"died":{"date":"1990","place":"New York"},"occupation":"baker","proof":"documented","sources":["Naturalization file, 1938 (example)"]},
+    {"id":"p13","name":"Rosa Marchetti","sex":"f","birthSurname":"Ferrero","father":"p26","mother":"p27","born":{"date":"1 May 1921","place":"Turin, Italy"},"died":{"date":"2004","place":"New York"},"occupation":"dressmaker","proof":"documented","sources":["Passenger list, Genoa to New York, 1947 (example)"]},
+    {"id":"p14","name":"Samuel Weiss","sex":"m","father":"p28","mother":"p29","born":{"date":"11 Sep 1922","place":"Lviv"},"died":{"date":"2001","place":"New York"},"occupation":"watchmaker","proof":"documented","sources":["Naturalization file, 1931 (example)"],"story":"Every clock in his flat showed a slightly different time."},
+    {"id":"p15","name":"Hannah Weiss","sex":"f","birthSurname":"Gold","father":"p30","mother":"p31","born":{"date":"28 Apr 1926","place":"New York"},"died":{"date":"2018","place":"New York"},"occupation":"violin teacher","proof":"documented","sources":["Birth certificate, New York (example)"]},
+    {"id":"p16","name":"Thomas Calder","sex":"m","father":"p32","mother":"p33","born":{"date":"8 Jun 1890","place":"Wick, Scotland"},"died":{"date":"1961","place":"Portland, Maine"},"occupation":"lighthouse keeper","proof":"documented","sources":["Lighthouse service book, 1921 (example)"],"story":"Kept a log of every ship and, on slow nights, of every gull."},
+    {"id":"p17","name":"Elspeth Calder","sex":"f","birthSurname":"Mackay","father":"p34","born":{"date":"1893","place":"Thurso, Scotland"},"died":{"date":"1970","place":"Portland, Maine"},"occupation":"weaver","proof":"documented","sources":["Marriage register, Wick, 1914 (example)"]},
+    {"id":"p18","name":"Patrick Doyle","sex":"m","father":"p36","mother":"p37","born":{"date":"17 Mar 1888","place":"Wexford, Ireland"},"died":{"date":"1957","place":"Boston, Massachusetts"},"occupation":"railway fireman","proof":"documented","sources":["Passenger list, Queenstown to Boston, 1907 (example)"]},
+    {"id":"p19","name":"Nora Doyle","sex":"f","birthSurname":"Keane","father":"p38","born":{"date":"2 Feb 1895","place":"Ennis, Ireland"},"died":{"date":"1981","place":"Boston, Massachusetts"},"occupation":"cook","proof":"documented","sources":["Census, 1920 (example)"],"story":"The Nora our Nora is named after."},
+    {"id":"p20","name":"Erik Lindqvist","sex":"m","father":"p40","born":{"date":"1885","place":"Umeå, Sweden"},"died":{"date":"1950","place":"Duluth, Minnesota"},"occupation":"lumberjack","proof":"documented","sources":["Naturalization file, 1912 (example)"]},
+    {"id":"p21","name":"Kristina Lindqvist","sex":"f","birthSurname":"Holm","father":"p42","mother":"p43","born":{"date":"24 Dec 1890","place":"Sundsvall, Sweden"},"died":{"date":"1966","place":"Duluth, Minnesota"},"proof":"documented","sources":["Parish register, Sundsvall (example)"]},
+    {"id":"p22","name":"Anders Dahl","sex":"m","father":"p44","mother":"p45","born":{"date":"1893","place":"Ålesund, Norway"},"died":{"date":"1959","place":"Duluth, Minnesota"},"occupation":"fisherman","proof":"documented","sources":["Passenger list, Bergen to New York, 1929 (example)"]},
+    {"id":"p24","name":"Luigi Marchetti","sex":"m","father":"p48","mother":"p49","born":{"date":"1884","place":"Lucca, Italy"},"died":{"date":"1962","place":"Lucca, Italy"},"occupation":"miller","proof":"documented","sources":["Parish register, Lucca (example)"]},
+    {"id":"p25","name":"Caterina Bruni","sex":"f","birthSurname":"Bruni","born":{"date":"1888","place":"Pisa, Italy"},"died":{"date":"1973","place":"Lucca, Italy"},"proof":"documented","sources":["Parish register, Lucca (example)"]},
+    {"id":"p26","name":"Antonio Ferrero","sex":"m","father":"p52","mother":"p53","born":{"date":"13 Jun 1890","place":"Asti, Italy"},"died":{"date":"1944","place":"Turin, Italy"},"occupation":"blacksmith","proof":"documented","sources":["Civil register, Turin (example)"]},
+    {"id":"p27","name":"Maria Conti","sex":"f","birthSurname":"Conti","father":"p54","born":{"date":"1896","place":"Turin, Italy"},"died":{"date":"1980","place":"Turin, Italy"},"proof":"likely","sources":["Family letters (example)"]},
+    {"id":"p28","name":"Jakob Weiss","sex":"m","father":"p56","born":{"date":"1889","place":"Lviv"},"died":{"date":"1961","place":"New York"},"occupation":"bookbinder","proof":"documented","sources":["Naturalization file, 1931 (example)"]},
+    {"id":"p29","name":"Perla Weiss","sex":"f","birthSurname":"Roth","father":"p58","mother":"p59","born":{"date":"1894","place":"Ternopil"},"died":{"date":"1968","place":"New York"},"proof":"likely","sources":["Gravestone, New York (example)"]},
+    {"id":"p30","name":"Mendel Gold","sex":"m","father":"p60","born":{"date":"1891","place":"Vilnius"},"died":{"date":"1955","place":"New York"},"occupation":"tailor","proof":"documented","sources":["Census, 1920 (example)"],"story":"Sewed one suit for himself in his life, and was married and buried in it."},
+    {"id":"p31","name":"Sara Gold","sex":"f","birthSurname":"Lipman","father":"p62","born":{"date":"1899","place":"Kaunas"},"died":{"date":"1983","place":"New York"},"proof":"documented","sources":["Marriage register, New York, 1922 (example)"]},
+    {"id":"p32","name":"James Calder","sex":"m","born":{"date":"1858","place":"Wick, Scotland"},"died":{"date":"1931","place":"Wick, Scotland"},"occupation":"cooper","proof":"documented","sources":["Census of Scotland, 1891 (example)"]},
+    {"id":"p33","name":"Janet Calder","sex":"f","birthSurname":"Sinclair","born":{"date":"abt 1862","place":"Orkney, Scotland"},"died":{"date":"1940","place":"Wick, Scotland"},"occupation":"herring gutter","proof":"likely","sources":["Census of Scotland, 1891 (example)"]},
+    {"id":"p34","name":"Donald Mackay","sex":"m","born":{"date":"1860","place":"Thurso, Scotland"},"died":{"date":"1928","place":"Thurso, Scotland"},"occupation":"crofter","proof":"documented","sources":["Parish register, Thurso (example)"]},
+    {"id":"p36","name":"Michael Doyle","sex":"m","born":{"date":"abt 1855","place":"Wexford, Ireland"},"died":{"date":"1919","place":"Wexford, Ireland"},"occupation":"stonemason","proof":"likely","sources":["Census of Ireland, 1901 (example)"]},
+    {"id":"p37","name":"Bridget Doyle","sex":"f","birthSurname":"Nolan","born":{"date":"1861","place":"New Ross, Ireland"},"died":{"date":"1933","place":"Wexford, Ireland"},"proof":"documented","sources":["Census of Ireland, 1901 (example)"]},
+    {"id":"p38","name":"John Keane","sex":"m","born":{"date":"1866","place":"Ennis, Ireland"},"died":{"date":"1935","place":"Ennis, Ireland"},"occupation":"farrier","proof":"documented","sources":["Census of Ireland, 1911 (example)"]},
+    {"id":"p40","name":"Per Lindqvist","sex":"m","born":{"date":"1850","place":"Umeå, Sweden"},"died":{"date":"1922","place":"Umeå, Sweden"},"occupation":"sawmill hand","proof":"documented","sources":["Parish register, Umeå (example)"]},
+    {"id":"p42","name":"Olof Holm","sex":"m","born":{"date":"abt 1857","place":"Härnösand, Sweden"},"occupation":"ship's carpenter","proof":"tradition","sources":["Told by Ruth Lindqvist (example)"],"story":"Said to have sailed twice around Cape Horn."},
+    {"id":"p43","name":"Brita Larsdotter","sex":"f","birthSurname":"Larsdotter","born":{"date":"1863","place":"Sundsvall, Sweden"},"died":{"date":"1944","place":"Sundsvall, Sweden"},"proof":"documented","sources":["Parish register, Sundsvall (example)"]},
+    {"id":"p44","name":"Lars Dahl","sex":"m","born":{"date":"1861","place":"Ålesund, Norway"},"died":{"date":"1930","place":"Ålesund, Norway"},"occupation":"net maker","proof":"documented","sources":["Census of Norway, 1900 (example)"]},
+    {"id":"p45","name":"Marit Nygaard","sex":"f","birthSurname":"Nygaard","born":{"date":"1866","place":"Molde, Norway"},"died":{"date":"1951","place":"Ålesund, Norway"},"occupation":"midwife","proof":"documented","sources":["Census of Norway, 1900 (example)"],"story":"Delivered some four hundred children and remembered all their names."},
+    {"id":"p48","name":"Pietro Marchetti","sex":"m","born":{"date":"1851","place":"Lucca, Italy"},"died":{"date":"1929","place":"Lucca, Italy"},"occupation":"miller's apprentice, later miller","proof":"documented","sources":["Parish register, Lucca (example)"]},
+    {"id":"p49","name":"Assunta Neri","sex":"f","birthSurname":"Neri","born":{"date":"1859","place":"Viareggio, Italy"},"died":{"date":"1937","place":"Lucca, Italy"},"proof":"documented","sources":["Parish register, Lucca (example)"]},
+    {"id":"p52","name":"Carlo Ferrero","sex":"m","born":{"date":"1860","place":"Asti, Italy"},"died":{"date":"1939","place":"Asti, Italy"},"occupation":"winegrower","proof":"documented","sources":["Civil register, Asti (example)"]},
+    {"id":"p53","name":"Teresa Galli","sex":"f","birthSurname":"Galli","born":{"date":"1866","place":"Alba, Italy"},"died":{"date":"1941","place":"Asti, Italy"},"proof":"documented","sources":["Civil register, Asti (example)"]},
+    {"id":"p54","name":"Domenico Conti","sex":"m","born":{"date":"abt 1868"},"died":{"place":"Turin, Italy"},"occupation":"coachman","proof":"tradition","sources":["Family story (example)"]},
+    {"id":"p56","name":"Baruch Weiss","sex":"m","born":{"date":"abt 1860","place":"Brody"},"died":{"date":"1921","place":"Lviv"},"occupation":"grain merchant","proof":"likely","sources":["Naming in the family (example)"]},
+    {"id":"p58","name":"Leib Roth","sex":"m","born":{"date":"1865","place":"Ternopil"},"occupation":"teacher","proof":"likely","sources":["Marriage register, Lviv, 1913 (example)"]},
+    {"id":"p59","name":"Gittel","sex":"f","proof":"tradition","sources":["Told by Hannah Gold (example)"],"story":"Only her first name is remembered."},
+    {"id":"p60","name":"Hirsch Gold","sex":"m","born":{"date":"1863","place":"Vilnius"},"died":{"date":"1930","place":"Vilnius"},"occupation":"goldsmith","proof":"documented","sources":["Gravestone, Vilnius (example)"]},
+    {"id":"p62","name":"Aron Lipman","sex":"m","born":{"date":"1870","place":"Kaunas"},"died":{"date":"1938","place":"Kaunas"},"occupation":"printer","proof":"documented","sources":["Trade directory, Kaunas (example)"]}
+  ],
+  "facts": [
+    {"person":"p16","question":"Who kept a logbook of ships and, on slow nights, of gulls?","story":"He tended the light for twenty-six years.","source":"Lighthouse logbook, 1921–1947 (example)"},
+    {"person":"p11","question":"Who crossed the ocean at the age of five with a doll and a jar of cloudberries?","story":"The jar arrived full. Nobody had been allowed to open it.","source":"Told by Ingrid herself (example)"},
+    {"person":"p14","question":"In whose apartment did every clock show a different time?","story":"He said it was the only way to know which one was wrong.","source":"Family story (example)"},
+    {"person":"p30","question":"Who sewed only one suit for himself in his whole life?","story":"He wore it to his wedding and he was buried in it.","source":"Family story (example)"},
+    {"person":"p45","question":"Who delivered about four hundred children and remembered all their names?","story":"Her notebook is still in Ålesund.","source":"Midwife's notebook (example)"},
+    {"person":"p4","question":"Who built eleven boats but could not swim?","story":"“That is why I build them well.”","source":"Told by Ruth (example)"},
+    {"person":"p6","question":"Who opened the shop at four every morning for forty-one years?","story":"The twelfth of each dozen rolls went to whoever was waiting outside.","source":"Family story (example)"},
+    {"person":"p42","question":"Who is said to have sailed twice around Cape Horn?","story":"Nobody has found the ship's papers yet. This one is a tradition.","source":"Told by Ruth Lindqvist (example)"},
+    {"person":"p19","question":"Whose name was given to the youngest in the family?","story":"She came to Boston alone at nineteen and cooked in one house for thirty years.","source":"Family letters (example)"},
+    {"person":"p59","question":"Of whom is only the first name remembered?","story":"Finding her surname is one of the family's open questions.","source":"Told by Hannah Gold (example)"},
+    {"person":"p9","question":"Who taught three generations of the same street to read?","story":"She corrected the spelling on birthday cards.","source":"Told by Frank Calder (example)"},
+    {"person":"p13","question":"Who arrived from Genoa in 1947 with a sewing machine as her only trunk?","story":"The dresses were inside the machine case.","source":"Passenger list, 1947 (example)"}
+  ]
+}

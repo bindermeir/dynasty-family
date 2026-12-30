@@ -1,0 +1,6 @@
+{
+  "name": "dynasty-family",
+  "description": "A card game made from your own family tree.",
+  "owner": { "name": "Meir Binder" },
+  "plugins": [{ "name": "dynasty-family", "source": "./", "description": "Turn a family tree into a card game the whole family can play." }]
+}
