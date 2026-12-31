@@ -16,8 +16,8 @@ The page also makes it from a GEDCOM or from names you type ("Save the family fi
       "proof": "documented", "sources": ["Lighthouse service book, 1921"], "photo": "photos/thomas.jpg" }
   ],
   "facts": [
-    { "person": "thomas", "question": "Who kept a logbook of ships and, on slow nights, of gulls?",
-      "story": "He tended the light for twenty-six years.", "source": "Lighthouse logbook, 1921–1947" }
+    { "person": "thomas", "title": "Ships and gulls", "question": "Who kept a logbook of ships and, on slow nights, of gulls?",
+      "story": "He tended the light for twenty-six years.", "source": "Lighthouse logbook, 1921–1947", "proof": "documented" }
   ],
   "crest": { "quarters": [ { "charge": "tower", "field": "blue", "metal": "gold", "text": "Thomas Calder kept the light." } ] }
 }
@@ -56,7 +56,18 @@ Free text (`story`, facts, crest) is kept as written, so do not write private th
 ## facts
 
 Quiz questions whose answer is a person in the deck. Yours come first; the game adds simple ones (place, trade, years) up to 60, and only when
-exactly one card fits. `answer` is needed only if it should say more than the name. `source` is printed under the answer.
+exactly one card fits. Every fact card shows a title, the question, three answers, and after that the story and where it is known from.
+
+| Field | Meaning |
+|---|---|
+| `person`, `question` | Needed. The id of the right person, and the question. |
+| `title` | Two to four words above the question. They must not give the answer away. |
+| `wrong` | Two wrong answers: ids of other people in the deck. Leave it out and the game picks two of the same sex and about the same generation. If the answer is not a person, write `answer` and two `wrong` texts of the same kind. |
+| `story` | One or two sentences, shown after the answer. |
+| `source` | Where it is known from: a record and its year, or who told it. |
+| `proof` | `documented`, `likely` or `tradition`, as for people. |
+| `answer` | Only if it should say more than the name. |
+| `image` | The file name of a picture. Without one the card carries a drawing; `drawing` chooses which, from the 50 below. |
 
 ## crest
 

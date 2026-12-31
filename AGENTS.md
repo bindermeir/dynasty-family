@@ -55,7 +55,10 @@ This is what makes it *their* game: questions, each with one right person in the
 real story and stop there; the page adds simple questions by itself.
 - Good: "Who sewed only one suit for himself in his whole life?" "Who crossed the ocean at five with a doll and a jar of cloudberries?"
 - Weak: "Who was born in 1874?" The game makes such questions by itself.
-- The question must not contain the name or give it away through a surname.
+- The question must not contain the name or give it away through a surname, and neither must the `title` (two to four words, like "Ships and gulls").
+- Every question is shown with three answers. The game picks two wrong ones by itself. Name them in `wrong` when you know two people who make it a real question, such as two who had the same trade.
+  Never put someone there of whom the same could be true.
+- Give each fact its `proof`: `documented` when a record says it, `tradition` when the family tells it. The card shows it.
 - Spread them over the branches, so that no side of the family is left out.
 
 ### 4. Design the emblem

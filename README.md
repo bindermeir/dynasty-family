@@ -45,8 +45,8 @@ The file is read in your browser and goes nowhere. Then press "Save the game" an
 
 | | |
 |---|---|
-| **Weave** | 2 to 6 players, people or the computer. Ask for cards, lay families and lines on the map, answer questions about them. Two can also play a short game on the inner 28 cards. |
-| **The Fan** | Put every ancestor in place, together. Then the question cards. Good with grandparents in the room. |
+| **Weave** | 2 to 6 players, people or the computer. Ask for cards, lay families and lines on the map, answer questions about them, three answers to choose from. Every player has a sign of their own. Two can also play a short game on the inner 28 cards. |
+| **The Fan** | Put every ancestor in place, together. Then the question cards: a right answer puts your token on that person, and most tokens wins. Good with grandparents in the room. |
 | **Families** | The simple version for ages six and up, on the screen or, once you have printed cards, on a table. Ask for cards and collect whole families of four. |
 | **The emblem** | One symbol for each grandparent's line, and a sentence that says why. A new emblem, not a claim to old arms. |
 

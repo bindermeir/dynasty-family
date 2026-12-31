@@ -98,17 +98,17 @@
     {"id":"p62","name":"Aron Lipman","sex":"m","born":{"date":"1870","place":"Kaunas"},"died":{"date":"1938","place":"Kaunas"},"occupation":"printer","proof":"documented","sources":["Trade directory, Kaunas (example)"]}
   ],
   "facts": [
-    {"person":"p16","question":"Who kept a logbook of ships and, on slow nights, of gulls?","story":"He tended the light for twenty-six years.","source":"Lighthouse logbook, 1921–1947 (example)"},
-    {"person":"p11","question":"Who crossed the ocean at the age of five with a doll and a jar of cloudberries?","story":"The jar arrived full. Nobody had been allowed to open it.","source":"Told by Ingrid herself (example)"},
-    {"person":"p14","question":"In whose apartment did every clock show a different time?","story":"He said it was the only way to know which one was wrong.","source":"Family story (example)"},
-    {"person":"p30","question":"Who sewed only one suit for himself in his whole life?","story":"He wore it to his wedding and he was buried in it.","source":"Family story (example)"},
-    {"person":"p45","question":"Who delivered about four hundred children and remembered all their names?","story":"Her notebook is still in Ålesund.","source":"Midwife's notebook (example)"},
-    {"person":"p4","question":"Who built eleven boats but could not swim?","story":"“That is why I build them well.”","source":"Told by Ruth (example)"},
-    {"person":"p6","question":"Who opened the shop at four every morning for forty-one years?","story":"The twelfth of each dozen rolls went to whoever was waiting outside.","source":"Family story (example)"},
-    {"person":"p42","question":"Who is said to have sailed twice around Cape Horn?","story":"Nobody has found the ship's papers yet. This one is a tradition.","source":"Told by Ruth Lindqvist (example)"},
-    {"person":"p19","question":"Whose name was given to the youngest in the family?","story":"She came to Boston alone at nineteen and cooked in one house for thirty years.","source":"Family letters (example)"},
-    {"person":"p59","question":"Of whom is only the first name remembered?","story":"Finding her surname is one of the family's open questions.","source":"Told by Hannah Gold (example)"},
-    {"person":"p9","question":"Who taught three generations of the same street to read?","story":"She corrected the spelling on birthday cards.","source":"Told by Frank Calder (example)"},
-    {"person":"p13","question":"Who arrived from Genoa in 1947 with a sewing machine as her only trunk?","story":"The dresses were inside the machine case.","source":"Passenger list, 1947 (example)"}
+    {"person":"p16","title":"Ships and gulls","question":"Who kept a logbook of ships and, on slow nights, of gulls?","wrong":["p36","p38"],"story":"He tended the light for twenty-six years.","source":"Lighthouse logbook, 1921–1947 (example)","proof":"documented","drawing":"quill"},
+    {"person":"p11","title":"A jar of cloudberries","question":"Who crossed the ocean at the age of five with a doll and a jar of cloudberries?","wrong":["p13","p19"],"story":"The jar arrived full. Nobody had been allowed to open it.","source":"Told by Ingrid herself (example)","proof":"tradition","drawing":"ship"},
+    {"person":"p14","title":"Which one is wrong?","question":"In whose apartment did every clock show a different time?","story":"He said it was the only way to know which one was wrong.","source":"Family story (example)","proof":"tradition","drawing":"wheel"},
+    {"person":"p30","title":"One suit","question":"Who sewed only one suit for himself in his whole life?","wrong":["p28","p26"],"story":"He wore it to his wedding and he was buried in it.","source":"Family story (example)","proof":"tradition","drawing":"scissors"},
+    {"person":"p45","title":"Four hundred names","question":"Who delivered about four hundred children and remembered all their names?","wrong":["p33","p43"],"story":"Her notebook is still in Ålesund.","source":"Midwife's notebook (example)","proof":"documented","drawing":"book"},
+    {"person":"p4","title":"Eleven boats","question":"Who built eleven boats but could not swim?","story":"“That is why I build them well.”","source":"Told by Ruth (example)","proof":"tradition","drawing":"ship"},
+    {"person":"p6","title":"Four in the morning","question":"Who opened the shop at four every morning for forty-one years?","story":"The twelfth of each dozen rolls went to whoever was waiting outside.","source":"Family story (example)","proof":"tradition","drawing":"wheat"},
+    {"person":"p42","title":"Around the Horn","question":"Who is said to have sailed twice around Cape Horn?","wrong":["p22","p44"],"story":"Nobody has found the ship's papers yet. This one is a tradition.","source":"Told by Ruth Lindqvist (example)","proof":"tradition","drawing":"compass"},
+    {"person":"p19","title":"A name handed down","question":"Whose name was given to the youngest in the family?","wrong":["p17","p21"],"story":"She came to Boston alone at nineteen and cooked in one house for thirty years.","source":"Family letters (example)","proof":"documented","drawing":"candle"},
+    {"person":"p59","title":"A thimble","question":"Who left behind a thimble, and nothing else?","wrong":["p49","p53"],"story":"Only her first name is remembered. Finding her surname is one of the family's open questions.","source":"Told by Hannah Gold (example)","proof":"tradition","drawing":"spool"},
+    {"person":"p9","title":"Reading lessons","question":"Who taught three generations of the same street to read?","story":"She corrected the spelling on birthday cards.","source":"Told by Frank Calder (example)","proof":"tradition","drawing":"book"},
+    {"person":"p13","title":"One trunk","question":"Who arrived from Genoa in 1947 with a sewing machine as her only trunk?","wrong":["p11","p15"],"story":"The dresses were inside the machine case.","source":"Passenger list, 1947 (example)","proof":"documented","drawing":"anchor"}
   ]
 }

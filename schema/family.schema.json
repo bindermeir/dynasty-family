@@ -219,6 +219,26 @@
      },
      "image": {
       "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "wrong": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "maxItems": 2
+     },
+     "proof": {
+      "enum": [
+       "documented",
+       "likely",
+       "tradition"
+      ]
+     },
+     "drawing": {
+      "type": "string"
      }
     }
    }
